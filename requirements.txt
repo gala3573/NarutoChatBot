@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+langchain
+langchain_community
+langchain_google_genai
+google-genai
+dotenv
+chromadb
+sentence-transformers
+langchain_chroma
+pydantic
+elastic-apm
+secure
+itsdangerous
+langchain_huggingface
